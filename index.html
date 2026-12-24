@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Лічильник</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; text-align: center; padding-top: 35vh; }
+    button { font-size: 24px; padding: 16px 40px; }
+  </style>
+</head>
+<body>
+  <h1 id="text">Натиснуто: 0</h1>
+  <button id="btn">Тисни</button>
+
+  <script>
+    let count = 0;
+    document.getElementById('btn').onclick = () => {
+      count++;
+      document.getElementById('text').textContent = 'Натиснуто: ' + count;
+    };
+  </script>
+</body>
+</html>
